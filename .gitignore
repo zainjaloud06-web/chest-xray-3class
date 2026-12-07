@@ -1,0 +1,18 @@
+# Data (large, download separately)
+data_3class/
+chest_xray/
+archive*/
+
+# Trained models
+*.keras
+*.h5
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editor
+.vscode/
+.ipynb_checkpoints/
